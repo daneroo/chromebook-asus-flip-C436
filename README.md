@@ -16,6 +16,8 @@ tl;dr
 
 The original ChromeOS firmware is still available in this repo, in case it had to be reverted to (`./original-firmware/BACKUP-HELIOS-Google_Helios.12672.28.0-2025.12.01.rom`).
 
+**NOTE**: While the battery was disconnected I had to use the original USB-C power adapter to stabilize the system - **No other power source worked!**. I think the requirement was **45W PD**.
+
 I had to revert to Method 2 - Full ROM only (RW_LEGACY blocked), which required disconnecting the battery to remove firmware write protection as seen here:
 
 ```bash
