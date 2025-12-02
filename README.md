@@ -7,6 +7,13 @@ Here is the resulting result: Omarchy installed and working.
 
 tl;dr
 
+## Resulting Omarchy Install
+
+- The OS is installed on the original 500G SSD (~1.5Gbps)
+- The USB-C ports are limited to 5Gbps so for external drives, this yields ~500MB/s sequential reads
+
+## Firmware Update Utility
+
 The original ChromeOS firmware is still available in this repo, in case it had to be reverted to (`./original-firmware/BACKUP-HELIOS-Google_Helios.12672.28.0-2025.12.01.rom`).
 
 I had to revert to Method 2 - Full ROM only (RW_LEGACY blocked), which required disconnecting the battery to remove firmware write protection as seen here:
@@ -27,4 +34,3 @@ Disconnecting the battery:
 ## References
 
 - [MrChromebox Firmware update utility](https://docs.mrchromebox.tech/docs/getting-started.html)
-
